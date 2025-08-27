@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_install",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(pkill:*)",
+      "mcp__playwright__browser_close",
+      "Bash(npx playwright open:*)",
+      "Bash(npx playwright screenshot:*)",
+      "Bash(npx playwright:*)",
+      "Bash(timeout 300s npx playwright install chromium)",
+      "Bash(rm:*)",
+      "Bash(mv:*)",
+      "Bash(xvfb-run:*)",
+      "Bash(DISPLAY=:99 npx playwright screenshot https://google.com screenshot.png)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx next:*)",
+      "Bash(curl:*)",
+      "Bash(NODE_ENV=development npx next dev -p 3000 -H 0.0.0.0)",
+      "Bash(npm run build:*)",
+      "Bash(python3:*)",
+      "Bash(ngrok:*)",
+      "Bash(lt:*)",
+      "WebSearch",
+      "Bash(node:*)",
+      "Bash(npm --version)",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=4096\" npm run dev)",
+      "Bash(npm cache clean:*)",
+      "Bash(NODE_OPTIONS=\"--no-turbo-tasks\" npm run dev)",
+      "Bash(NEXT_TELEMETRY_DISABLED=1 npm run dev)",
+      "Bash(npx:*)",
+      "Bash(timeout 300s npx create-next-app@latest temp-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npm run serve:*)",
+      "mcp__openai-gpt-image__create-image",
+      "Bash(sudo ufw:*)",
+      "Bash(ss:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "/root/.cache/ms-playwright",
+      "/tmp"
+    ]
+  }
+}
