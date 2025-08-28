@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastingPro - Showcase with Generated Images</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .loading-bg {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dbeafe 50%, #faf5ff 100%);
+        }
+        
+        .spinner {
+            border: 4px solid #dcfce7;
+            border-top: 4px solid #22c55e;
+            border-radius: 50%;
+            width: 64px;
+            height: 64px;
+            animation: spin 2s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading" class="fixed inset-0 z-50 flex items-center justify-center loading-bg">
+        <div class="absolute inset-0 opacity-30">
+            <img src="/public/loading-bg.png" alt="" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 text-center">
+            <div class="spinner mx-auto mb-4"></div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">FastingPro загружается</h3>
+            <p class="text-gray-600">Подготавливаем ваш путь к здоровью...</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="opacity-0">
+        <!-- Header -->
+        <header class="bg-white/80 backdrop-blur-sm fixed w-full top-0 z-40 shadow-sm">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+                <div class="text-2xl font-bold bg-gradient-to-r from-green-500 to-blue-600 bg-clip-text text-transparent">
+                    FastingPro
+                </div>
+                <button class="bg-gradient-to-r from-green-500 to-blue-600 text-white px-6 py-2 rounded-full">
+                    Скачать
+                </button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative min-h-screen bg-gradient-to-br from-green-50 via-blue-50 to-purple-50 pt-20 overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <img src="/public/hero-image.png" alt="Intermittent fasting lifestyle" class="w-full h-full object-cover">
+            </div>
+            <div class="max-w-7xl mx-auto px-4 py-20 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-center lg:text-left">
+                        <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                            Революция в
+                            <span class="bg-gradient-to-r from-green-500 to-blue-600 bg-clip-text text-transparent">интервальном голодании</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                            Достигайте ваших целей в здоровье и фитнесе с самым передовым приложением для интервального голодания
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button class="bg-gradient-to-r from-green-500 to-blue-600 text-white px-8 py-4 rounded-full font-semibold">
+                                Скачать бесплатно
+                            </button>
+                            <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-full font-semibold hover:border-green-500">
+                                Посмотреть демо
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="/public/healthy-lifestyle.png" alt="Healthy lifestyle illustration" 
+                             class="w-full max-w-lg mx-auto rounded-2xl shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto mt-16">
+                    <div class="text-center bg-white/80 backdrop-blur-sm rounded-xl p-6">
+                        <div class="text-4xl font-bold text-gray-900 mb-2">100K+</div>
+                        <div class="text-gray-600">Активных пользователей</div>
+                    </div>
+                    <div class="text-center bg-white/80 backdrop-blur-sm rounded-xl p-6">
+                        <div class="text-4xl font-bold text-gray-900 mb-2">95%</div>
+                        <div class="text-gray-600">Довольных клиентов</div>
+                    </div>
+                    <div class="text-center bg-white/80 backdrop-blur-sm rounded-xl p-6">
+                        <div class="text-4xl font-bold text-gray-900 mb-2">4.8</div>
+                        <div class="text-gray-600">Рейтинг в App Store</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20 bg-white relative">
+            <div class="absolute top-10 right-10 opacity-5">
+                <img src="/public/community.png" alt="Community background" class="w-96 h-96 rounded-full">
+            </div>
+            <div class="max-w-7xl mx-auto px-4 relative z-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                        Почему выбирают FastingPro?
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Мы объединили передовые технологии с научными исследованиями
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-2xl text-center">
+                        <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-3 rounded-xl w-fit mx-auto mb-6">
+                            ⏰
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Гибкие протоколы</h3>
+                        <p class="text-gray-600">16:8, 18:6, 20:4 и другие популярные методы интервального голодания</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-2xl text-center">
+                        <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-3 rounded-xl w-fit mx-auto mb-6">
+                            ⚡
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Быстрые результаты</h3>
+                        <p class="text-gray-600">Научно доказанная эффективность уже через 2 недели использования</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-2xl text-center">
+                        <div class="bg-gradient-to-r from-green-500 to-blue-600 text-white p-3 rounded-xl w-fit mx-auto mb-6">
+                            👥
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Сообщество</h3>
+                        <p class="text-gray-600">Более 100,000+ пользователей достигли своих целей с FastingPro</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Preview Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-8">
+                    Простота в использовании
+                </h2>
+                <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                    Интуитивный интерфейс, который делает интервальное голодание доступным для каждого
+                </p>
+                
+                <div class="bg-gradient-to-r from-green-500 to-blue-600 p-1 rounded-3xl inline-block">
+                    <div class="bg-white p-8 rounded-3xl">
+                        <img src="/public/app-preview.png" alt="FastingPro app preview" 
+                             class="mx-auto rounded-2xl shadow-lg max-w-xs">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 bg-gradient-to-r from-green-500 to-blue-600 text-white">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    Начните свой путь к здоровью уже сегодня
+                </h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Присоединяйтесь к тысячам людей, которые уже изменили свою жизнь с FastingPro
+                </p>
+                <button class="bg-white text-green-600 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl">
+                    Скачать FastingPro
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Show loading for 3 seconds, then fade to main content
+        setTimeout(() => {
+            document.getElementById('loading').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('main-content').classList.add('opacity-100', 'fade-in');
+            }, 500);
+        }, 3000);
+    </script>
+</body>
+</html>
